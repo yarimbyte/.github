@@ -11,30 +11,30 @@ yarayan parçaları herkesin kullanabileceği küçük araçlara dönüştürüy
 
 ## ✅ Kullanıma hazır
 
-| Proje | Ne yapar |
+| Proje | Sorun ve çözüm |
 |---|---|
-| 🛡️ [haze-privacy-hook](https://github.com/yarimbyte/haze-privacy-hook) | Adınız ya da bir müşterinizin adı gibi kişisel verileri yanlışlıkla git'e göndermenizi engeller |
+| 🛡️ [haze-privacy-hook](https://github.com/yarimbyte/haze-privacy-hook) | Müşterinin adını az kalsın GitHub'a mı gönderiyordunuz? Commit'i bilgisayarınızdan çıkmadan durdurur. |
 
 ## 🚧 Yapım aşamasında
 
 Her birinin ilk hâli kendi evimde çalışıyor. Sizin de kurabileceğiniz araçlara dönüştürüyorum, aşağı yukarı bu sırayla:
 
-| Proje | Ne yapacak |
+| Proje | Sorun ve çözüm |
 |---|---|
-| 🙈 [haze-redact](https://github.com/yarimbyte/haze-redact) | Metindeki şifre, kod ve kart numaralarını yapay zekâyla ya da başkasıyla paylaşmadan önce gizler |
-| 🎭 [haze-face](https://github.com/yarimbyte/haze-face) | Yapay zekâ asistanınıza yüz verir: o konuşur ve çalışırken küçük ekranda kendi kliplerinizi oynatır |
-| 🌡️ [haze-sensors](https://github.com/yarimbyte/haze-sensors) | Windows bilgisayarın sıcaklık, yük, bellek ve disk değerlerini kendi uygulamanız için okur |
-| 📊 [haze-hardware-ui](https://github.com/yarimbyte/haze-hardware-ui) | Sıcaklık, yük, fan ve disk hızı için React'te hazır göstergeler ve grafikler |
-| 🗣️ [haze-speech-tr](https://github.com/yarimbyte/haze-speech-tr) | Türkçe seslendirmenin İngilizce kelimeleri, kısaltmaları ve sayıları doğru okumasını sağlar |
-| 🚀 [haze-release](https://github.com/yarimbyte/haze-release) | Bir yazılım güncellemesini izler, gerçekten nasıl bittiğini bir kez söyler |
-| 👁️ [haze-vision](https://github.com/yarimbyte/haze-vision) | Ev projeniz tanıştırdığınız kişileri tanısın, görüntü hiçbir yere gitmesin |
-| ✋ [haze-approval](https://github.com/yarimbyte/haze-approval) | Yapay zekâ bir iş yapmadan önce size sorar: tam olarak ne yapacağını görür, onaylar ya da reddedersiniz |
+| 🙈 [haze-redact](https://github.com/yarimbyte/haze-redact) | ChatGPT'ye yanlışlıkla şifre mi yapıştırdınız? Metni paylaşmadan önce şifreleri, kodları ve kart numaralarını gizler. |
+| 🎭 [haze-face](https://github.com/yarimbyte/haze-face) | Yapay zekâ asistanınız yalnızca bir ses mi? Küçük bir ekranda, kendi kliplerinizle ona yüz verir. |
+| 🌡️ [haze-sensors](https://github.com/yarimbyte/haze-sensors) | Her donanım sensörü ayrı dilden mi konuşuyor? Sıcaklık, yük ve disk değerlerini uygulamanıza tek biçimde verir. |
+| 📊 [haze-hardware-ui](https://github.com/yarimbyte/haze-hardware-ui) | Her seferinde sıfırdan gösterge mi çiziyorsunuz? Sıcaklık, yük, fan ve disk hızı için hazır React grafikleri. |
+| 🗣️ [haze-speech-tr](https://github.com/yarimbyte/haze-speech-tr) | Türkçe seslendirme "Wi-Fi" ve "update" deyince tökezliyor mu? İngilizce kelimeleri insanların söylediği gibi okutur. |
+| 🚀 [haze-release](https://github.com/yarimbyte/haze-release) | Betik "tamam" dedi ama gerçekten bitti mi? Güncellemenin gerçek sonunu bekler ve bir kez haber verir. |
+| 👁️ [haze-vision](https://github.com/yarimbyte/haze-vision) | Kamera aileyi tanısın ama görüntü evden çıkmasın mı istiyorsunuz? Yüzleri kendi bilgisayarınızda tanır. |
+| ✋ [haze-approval](https://github.com/yarimbyte/haze-approval) | Yapay zekâ yanlış şeyi siler diye mi korkuyorsunuz? Yapacağı işi önce gösterir ve sizin onayınızı bekler. |
 
 ## 🗺️ Haritada sırada
 
-| Proje | Ne yapacak |
+| Proje | Sorun ve çözüm |
 |---|---|
-| 🌐 [haze-browser](https://github.com/yarimbyte/haze-browser) | Yapay zekâ asistanınız web sayfalarını sizi tanımayan temiz bir tarayıcıda okur |
+| 🌐 [haze-browser](https://github.com/yarimbyte/haze-browser) | Bankanızın açık olduğu tarayıcıya yapay zekâyı sokmak istemiyor musunuz? Ona yalnızca okuyan, temiz bir tarayıcı verir. |
 
 Bu projelerin sayfaları açık, kodları henüz orada değil, tarih de yok.
 
