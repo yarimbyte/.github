@@ -11,25 +11,97 @@ yarayan parçaları burada küçük araçlar olarak paylaşır. Hepsi ücretsiz 
 
 ## ✅ Kullanıma hazır
 
-| Proje | Ne yapar |
-|---|---|
-| 🛡️ [haze-privacy-hook](https://github.com/yarimbyte/haze-privacy-hook) | İçinde kişisel veri olan commit'i durduran git hook'ları |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🌡️ [haze-sensors](https://github.com/yarimbyte/haze-sensors)**<br>
+Windows bilgisayarın ya da Mac'in sıcaklık, yük, bellek, fan ve disk değerlerini terminalde gösterir
+
+<a href="https://github.com/yarimbyte/haze-sensors"><img src="https://raw.githubusercontent.com/yarimbyte/haze-sensors/develop/docs/images/dashboard.png" width="400" alt="İşlemci, ekran kartı ve bellek ölçümlerini gösteren terminal ekranı"></a>
+
+</td>
+<td width="50%" valign="top">
+
+**🛡️ [haze-privacy-hook](https://github.com/yarimbyte/haze-privacy-hook)**<br>
+İçinde kişisel veri olan commit'i durduran git hook'ları
+
+<a href="https://github.com/yarimbyte/haze-privacy-hook"><img src="https://raw.githubusercontent.com/yarimbyte/haze-privacy-hook/develop/docs/images/stopped-commit.png" width="400" alt="Listedeki bir adı içeren commit'in durduğu terminal"></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🚀 [haze-release](https://github.com/yarimbyte/haze-release)**<br>
+Yazılım güncellemesini izler, nasıl bittiğini bir kez bildirir
+
+<a href="https://github.com/yarimbyte/haze-release"><img src="https://raw.githubusercontent.com/yarimbyte/haze-release/develop/docs/images/terminal.png" width="400" alt="Güncellemenin bittiğini bir kez bildiren terminal"></a>
+
+</td>
+</tr>
+</table>
 
 ## 🚧 Yapım aşamasında
 
-Her birinin ilk hâli kendi sistemimizde çalışıyor. Sizin de kurabileceğiniz araçlara dönüştürüyoruz, aşağı yukarı bu
-sırayla:
+Her birinin ilk hâli kendi sistemimizde çalışıyor, resimler de oradan. Sizin de kurabileceğiniz araçlara dönüştürüyoruz.
 
-| Proje | Ne yapar |
-|---|---|
-| 🙈 [haze-redact](https://github.com/yarimbyte/haze-redact) | Metindeki şifre, kod ve kart numaralarını gizler |
-| 🎭 [haze-face](https://github.com/yarimbyte/haze-face) | Yapay zekâ asistanı konuşurken ya da çalışırken küçük ekranda kendi kliplerinizi oynatır |
-| 🌡️ [haze-sensors](https://github.com/yarimbyte/haze-sensors) | Windows bilgisayarın sıcaklık, yük, bellek ve disk değerlerini okur |
-| 📊 [haze-hardware-ui](https://github.com/yarimbyte/haze-hardware-ui) | Sıcaklık, yük, fan ve disk hızı için React göstergeleri ve grafikleri |
-| 🗣️ [haze-speech-tr](https://github.com/yarimbyte/haze-speech-tr) | Türkçe metni seslendirmeye hazırlar, İngilizce kelimeler doğru okunur |
-| 🚀 [haze-release](https://github.com/yarimbyte/haze-release) | Yazılım güncellemesini izler, nasıl bittiğini bir kez bildirir |
-| 👁️ [haze-vision](https://github.com/yarimbyte/haze-vision) | Kaydettiğiniz kişileri kameradan, kendi bilgisayarınızda tanır |
-| ✋ [haze-approval](https://github.com/yarimbyte/haze-approval) | Yapay zekâ ajanı bir işlem yapmadan önce onayınızı ister |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🎭 [haze-face](https://github.com/yarimbyte/haze-face)**<br>
+Yapay zekâ asistanı konuşurken ya da çalışırken küçük ekranda kendi kliplerinizi oynatır
+
+<a href="https://github.com/yarimbyte/haze-face"><img src="https://raw.githubusercontent.com/yarimbyte/haze-face/develop/docs/images/case-screen.jpg" height="300" alt="Uzun ön ekranında asistanı gösteren bilgisayar kasası"></a>
+
+</td>
+<td width="50%" valign="top">
+
+**👁️ [haze-vision](https://github.com/yarimbyte/haze-vision)**<br>
+Kaydettiğiniz kişileri kameradan, kendi bilgisayarınızda tanır
+
+<a href="https://github.com/yarimbyte/haze-vision"><img src="https://raw.githubusercontent.com/yarimbyte/haze-vision/develop/docs/images/unknown-face.jpg" height="300" alt="Bir yüzü &quot;Tanımıyorum&quot; diye etiketleyen kamera görüntüsü"></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🙈 [haze-redact](https://github.com/yarimbyte/haze-redact)**<br>
+Metindeki şifre, kod ve kart numaralarını gizler
+
+<a href="https://github.com/yarimbyte/haze-redact"><img src="https://raw.githubusercontent.com/yarimbyte/haze-redact/develop/docs/images/hidden-in-chat.png" width="400" alt="Uydurma bir şifrenin gizlendiği sohbet"></a>
+
+</td>
+<td width="50%" valign="top">
+
+**✋ [haze-approval](https://github.com/yarimbyte/haze-approval)**<br>
+Yapay zekâ ajanı bir işlem yapmadan önce onayınızı ister
+
+<a href="https://github.com/yarimbyte/haze-approval"><img src="https://raw.githubusercontent.com/yarimbyte/haze-approval/develop/docs/images/approved-card.png" width="400" alt="Neyin güncelleneceğini gösteren onay kartı"></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**📊 [haze-hardware-ui](https://github.com/yarimbyte/haze-hardware-ui)**<br>
+Sıcaklık, yük, fan ve disk hızı için React göstergeleri ve grafikleri
+
+<a href="https://github.com/yarimbyte/haze-hardware-ui"><img src="https://raw.githubusercontent.com/yarimbyte/haze-hardware-ui/develop/docs/images/hardware-page.png" width="400" alt="Göstergeli ve sıcaklık grafikli donanım sayfası"></a>
+
+</td>
+<td width="50%" valign="top">
+
+**🗣️ [haze-speech-tr](https://github.com/yarimbyte/haze-speech-tr)**<br>
+Türkçe metni seslendirmeye hazırlar, İngilizce kelimeler doğru okunur
+
+<a href="https://github.com/yarimbyte/haze-speech-tr"><img src="https://raw.githubusercontent.com/yarimbyte/haze-speech-tr/develop/docs/images/examples.png" width="400" alt="Cümlelerin yazılışı ve okunuşu"></a>
+
+</td>
+</tr>
+</table>
 
 ## 🗺️ Haritada sırada
 
@@ -37,7 +109,7 @@ sırayla:
 |---|---|
 | 🌐 [haze-browser](https://github.com/yarimbyte/haze-browser) | Yapay zekâ asistanı web sayfalarını ayrı, temiz bir tarayıcı oturumunda okur |
 
-Bu projelerin sayfaları açık, kodları henüz orada değil, tarih de yok.
+Yapım aşamasında ve sırada olan projelerin sayfaları açık, kodları henüz orada değil, tarih de yok.
 
 ## 💬 Katılmak isterseniz
 

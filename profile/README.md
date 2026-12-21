@@ -11,25 +11,98 @@ shares the useful parts here as small tools, free and open source.
 
 ## ✅ Ready to use
 
-| Project | What it does |
-|---|---|
-| 🛡️ [haze-privacy-hook](https://github.com/yarimbyte/haze-privacy-hook) | Git hooks that stop a commit when it holds personal data |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🌡️ [haze-sensors](https://github.com/yarimbyte/haze-sensors)**<br>
+Shows the temperature, load, memory, fan and disk readings of a Windows PC or a Mac in the terminal
+
+<a href="https://github.com/yarimbyte/haze-sensors"><img src="https://raw.githubusercontent.com/yarimbyte/haze-sensors/develop/docs/images/dashboard.png" width="400" alt="Terminal dashboard with live processor, graphics card and memory readings"></a>
+
+</td>
+<td width="50%" valign="top">
+
+**🛡️ [haze-privacy-hook](https://github.com/yarimbyte/haze-privacy-hook)**<br>
+Git hooks that stop a commit when it holds personal data
+
+<a href="https://github.com/yarimbyte/haze-privacy-hook"><img src="https://raw.githubusercontent.com/yarimbyte/haze-privacy-hook/develop/docs/images/stopped-commit.png" width="400" alt="Terminal in which a commit with a listed name is stopped"></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🚀 [haze-release](https://github.com/yarimbyte/haze-release)**<br>
+Follows a software update and reports once how it ended
+
+<a href="https://github.com/yarimbyte/haze-release"><img src="https://raw.githubusercontent.com/yarimbyte/haze-release/develop/docs/images/terminal.png" width="400" alt="Terminal in which the end of an update is reported once"></a>
+
+</td>
+</tr>
+</table>
 
 ## 🚧 In progress
 
-A first version of each already runs in our own setup. We are turning them into tools you can install, roughly in this
-order:
+A first version of each already runs in our own setup. We are turning them into tools you can install. The pictures are
+from that setup, so the screens are in Turkish.
 
-| Project | What it does |
-|---|---|
-| 🙈 [haze-redact](https://github.com/yarimbyte/haze-redact) | Hides passwords, codes and card numbers in a text |
-| 🎭 [haze-face](https://github.com/yarimbyte/haze-face) | Plays your own clips on a small screen while an AI assistant talks or works |
-| 🌡️ [haze-sensors](https://github.com/yarimbyte/haze-sensors) | Reads temperature, load, memory and disk values of a Windows PC |
-| 📊 [haze-hardware-ui](https://github.com/yarimbyte/haze-hardware-ui) | React gauges and charts for temperature, load, fan and disk speed |
-| 🗣️ [haze-speech-tr](https://github.com/yarimbyte/haze-speech-tr) | Prepares Turkish text for speech, so that English words are pronounced correctly |
-| 🚀 [haze-release](https://github.com/yarimbyte/haze-release) | Follows a software update and reports once how it ended |
-| 👁️ [haze-vision](https://github.com/yarimbyte/haze-vision) | Recognises the people you register from a camera, on your own computer |
-| ✋ [haze-approval](https://github.com/yarimbyte/haze-approval) | Asks for your approval before an AI agent runs an action |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🎭 [haze-face](https://github.com/yarimbyte/haze-face)**<br>
+Plays your own clips on a small screen while an AI assistant talks or works
+
+<a href="https://github.com/yarimbyte/haze-face"><img src="https://raw.githubusercontent.com/yarimbyte/haze-face/develop/docs/images/case-screen.jpg" height="300" alt="Computer case with a tall screen that shows the assistant"></a>
+
+</td>
+<td width="50%" valign="top">
+
+**👁️ [haze-vision](https://github.com/yarimbyte/haze-vision)**<br>
+Recognises the people you register from a camera, on your own computer
+
+<a href="https://github.com/yarimbyte/haze-vision"><img src="https://raw.githubusercontent.com/yarimbyte/haze-vision/develop/docs/images/unknown-face.jpg" height="300" alt="Camera frame with a face labelled as unknown"></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🙈 [haze-redact](https://github.com/yarimbyte/haze-redact)**<br>
+Hides passwords, codes and card numbers in a text
+
+<a href="https://github.com/yarimbyte/haze-redact"><img src="https://raw.githubusercontent.com/yarimbyte/haze-redact/develop/docs/images/hidden-in-chat.png" width="400" alt="Chat in which a made-up password is hidden"></a>
+
+</td>
+<td width="50%" valign="top">
+
+**✋ [haze-approval](https://github.com/yarimbyte/haze-approval)**<br>
+Asks for your approval before an AI agent runs an action
+
+<a href="https://github.com/yarimbyte/haze-approval"><img src="https://raw.githubusercontent.com/yarimbyte/haze-approval/develop/docs/images/approved-card.png" width="400" alt="Approval card that lists what will be updated"></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**📊 [haze-hardware-ui](https://github.com/yarimbyte/haze-hardware-ui)**<br>
+React gauges and charts for temperature, load, fan and disk speed
+
+<a href="https://github.com/yarimbyte/haze-hardware-ui"><img src="https://raw.githubusercontent.com/yarimbyte/haze-hardware-ui/develop/docs/images/hardware-page.png" width="400" alt="Hardware page with gauges and temperature charts"></a>
+
+</td>
+<td width="50%" valign="top">
+
+**🗣️ [haze-speech-tr](https://github.com/yarimbyte/haze-speech-tr)**<br>
+Prepares Turkish text for speech, so that English words are pronounced correctly
+
+<a href="https://github.com/yarimbyte/haze-speech-tr"><img src="https://raw.githubusercontent.com/yarimbyte/haze-speech-tr/develop/docs/images/examples.png" width="400" alt="Turkish sentences as they are written and as they are spoken"></a>
+
+</td>
+</tr>
+</table>
 
 ## 🗺️ Next on the map
 
@@ -37,7 +110,7 @@ order:
 |---|---|
 | 🌐 [haze-browser](https://github.com/yarimbyte/haze-browser) | Lets an AI assistant read web pages in a separate, clean browser session |
 
-The pages of these projects are open, their code is not there yet, and there are no dates.
+The pages of the projects in progress and on the map are open, their code is not there yet, and there are no dates.
 
 ## 💬 Taking part
 
