@@ -2,8 +2,10 @@
 
 [🇬🇧 English](README.md)
 
-Basit işlere biraz fazla mühendislik katan bir bilgisayar mühendisiyim. Evde yaptıklarımı videoya çekiyorum, başkasının
-da işine yarayacak parçaları burada ücretsiz ve açık kaynak paylaşıyorum.
+Basit işlere biraz fazla mühendislik katan bir bilgisayar mühendisiyim. Evde yaptıklarımı videoya çekiyorum, sonra işe
+yarayan parçaları herkesin kullanabileceği küçük araçlara dönüştürüyorum. Hepsi ücretsiz ve açık kaynak.
+
+<a href="https://www.youtube.com/shorts/ld7s9lRbK1Y"><img src="https://i.ytimg.com/vi/ld7s9lRbK1Y/oardefault.jpg" width="200" alt="Uzaktaki kumanda belası"></a> <a href="https://www.youtube.com/shorts/aOjJ8Abkse0"><img src="https://i.ytimg.com/vi/aOjJ8Abkse0/oardefault.jpg" width="200" alt="Misafir Wi-Fi şifresini sorunca"></a>
 
 🎬 [YouTube](https://www.youtube.com/@yarimbyte) · 📸 [Instagram](https://www.instagram.com/yarimbyte)
 
@@ -11,31 +13,30 @@ da işine yarayacak parçaları burada ücretsiz ve açık kaynak paylaşıyorum
 
 | Proje | Ne yapar |
 |---|---|
-| 🛡️ [haze-privacy-hook](https://github.com/yarimbyte/haze-privacy-hook) | İçinde adınız ya da bir müşterinizin adı gibi kişisel veri olan git commit'ini durdurur |
+| 🛡️ [haze-privacy-hook](https://github.com/yarimbyte/haze-privacy-hook) | Adınız ya da bir müşterinizin adı gibi kişisel verileri yanlışlıkla git'e göndermenizi engeller |
 
 ## 🚧 Yapım aşamasında
 
-Bunlar Haze'in içinde zaten çalışıyor. Haze, evde kendim topladığım bir bilgisayarda yaşayan kişisel yapay zekâm. Tek
-başlarına da çalışsınlar diye sırayla ayırıyorum, aşağı yukarı bu sırayla:
+Her birinin ilk hâli kendi evimde çalışıyor. Sizin de kurabileceğiniz araçlara dönüştürüyorum, aşağı yukarı bu sırayla:
 
 | Proje | Ne yapacak |
 |---|---|
-| 🙈 [haze-redact](https://github.com/yarimbyte/haze-redact) | Bir metindeki şifre, kod ve kart numaralarını yapay zekâ modeline gitmeden gizler (Python) |
-| 🎭 [haze-face](https://github.com/yarimbyte/haze-face) | Küçük bir ekranda kendi kliplerinizi oynatır: asistanınız konuşurken birini, çalışırken başkasını |
-| 🌡️ [haze-sensors](https://github.com/yarimbyte/haze-sensors) | Bilgisayarınızın sıcaklık, yük, bellek ve disk değerlerini okur (.NET) |
-| 📊 [haze-hardware-ui](https://github.com/yarimbyte/haze-hardware-ui) | Bu değerler için göstergeler ve grafikler (React) |
-| 🗣️ [haze-speech-tr](https://github.com/yarimbyte/haze-speech-tr) | Türkçe metni seslendirmeye hazırlar, İngilizce kelimeler ve kısaltmalar doğru okunur |
-| 🚀 [haze-release](https://github.com/yarimbyte/haze-release) | Bir güncellemeyi izler, nasıl bittiğini bir kez söyler: tamamlandı, başarısız oldu ya da geri alındı |
-| 👁️ [haze-vision](https://github.com/yarimbyte/haze-vision) | Seçtiğiniz kameradan görüntü alır, yüzleri eşleştirir; her şey cihazınızda kalır |
-| ✋ [haze-approval](https://github.com/yarimbyte/haze-approval) | Yapay zekânın yapmak üzere olduğu işi gösterir, yalnızca siz onaylarsanız bir kez yapar |
+| 🙈 [haze-redact](https://github.com/yarimbyte/haze-redact) | Metindeki şifre, kod ve kart numaralarını yapay zekâyla ya da başkasıyla paylaşmadan önce gizler |
+| 🎭 [haze-face](https://github.com/yarimbyte/haze-face) | Yapay zekâ asistanınıza yüz verir: o konuşur ve çalışırken küçük ekranda kendi kliplerinizi oynatır |
+| 🌡️ [haze-sensors](https://github.com/yarimbyte/haze-sensors) | Windows bilgisayarın sıcaklık, yük, bellek ve disk değerlerini kendi uygulamanız için okur |
+| 📊 [haze-hardware-ui](https://github.com/yarimbyte/haze-hardware-ui) | Sıcaklık, yük, fan ve disk hızı için React'te hazır göstergeler ve grafikler |
+| 🗣️ [haze-speech-tr](https://github.com/yarimbyte/haze-speech-tr) | Türkçe seslendirmenin İngilizce kelimeleri, kısaltmaları ve sayıları doğru okumasını sağlar |
+| 🚀 [haze-release](https://github.com/yarimbyte/haze-release) | Bir yazılım güncellemesini izler, gerçekten nasıl bittiğini bir kez söyler |
+| 👁️ [haze-vision](https://github.com/yarimbyte/haze-vision) | Ev projeniz tanıştırdığınız kişileri tanısın, görüntü hiçbir yere gitmesin |
+| ✋ [haze-approval](https://github.com/yarimbyte/haze-approval) | Yapay zekâ bir iş yapmadan önce size sorar: tam olarak ne yapacağını görür, onaylar ya da reddedersiniz |
 
 ## 🗺️ Haritada sırada
 
 | Proje | Ne yapacak |
 |---|---|
-| 🌐 [haze-browser](https://github.com/yarimbyte/haze-browser) | Web sayfasını temiz bir oturumda açar, metnini ve tablolarını yapay zekâ asistanınıza verir |
+| 🌐 [haze-browser](https://github.com/yarimbyte/haze-browser) | Yapay zekâ asistanınız web sayfalarını sizi tanımayan temiz bir tarayıcıda okur |
 
-Bu projelerin repoları açık ama kodları henüz orada değil, tarih de yok. Haze'in kendisi açık kaynak değil.
+Bu projelerin sayfaları açık, kodları henüz orada değil, tarih de yok.
 
 ## 💬 Katılmak isterseniz
 

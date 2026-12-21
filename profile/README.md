@@ -2,8 +2,10 @@
 
 [🇹🇷 Türkçe](https://github.com/yarimbyte/.github/blob/main/profile/README.tr.md)
 
-I am a computer engineer who puts a little too much engineering into simple things. I film what I build at home, and the
-parts that can be useful to someone else end up here, free and open source.
+I am a computer engineer who puts a little too much engineering into simple things. I film what I build at home, then
+turn the useful parts into small tools anyone can use, free and open source.
+
+<a href="https://www.youtube.com/shorts/ld7s9lRbK1Y"><img src="https://i.ytimg.com/vi/ld7s9lRbK1Y/oardefault.jpg" width="200" alt="The remote is too far away"></a> <a href="https://www.youtube.com/shorts/aOjJ8Abkse0"><img src="https://i.ytimg.com/vi/aOjJ8Abkse0/oardefault.jpg" width="200" alt="A guest asks for the Wi-Fi password"></a>
 
 🎬 [YouTube](https://www.youtube.com/@yarimbyte) · 📸 [Instagram](https://www.instagram.com/yarimbyte) (in Turkish)
 
@@ -11,31 +13,30 @@ parts that can be useful to someone else end up here, free and open source.
 
 | Project | What it does |
 |---|---|
-| 🛡️ [haze-privacy-hook](https://github.com/yarimbyte/haze-privacy-hook) | Stops a git commit when it holds personal data, such as your name or a customer's |
+| 🛡️ [haze-privacy-hook](https://github.com/yarimbyte/haze-privacy-hook) | Stops you from committing personal data to git, such as your name or a customer's |
 
 ## 🚧 In progress
 
-These already work inside Haze, the personal AI that lives in a computer I put together at home. I am taking them out one
-by one so that they run on their own, roughly in this order:
+A first version of each runs in my own home. I am turning them into tools you can install, roughly in this order:
 
 | Project | What it will do |
 |---|---|
-| 🙈 [haze-redact](https://github.com/yarimbyte/haze-redact) | Masks passwords, codes and card numbers in a text before it reaches an AI model (Python) |
-| 🎭 [haze-face](https://github.com/yarimbyte/haze-face) | Plays your own clips on a small screen: one while your assistant talks, another while it works |
-| 🌡️ [haze-sensors](https://github.com/yarimbyte/haze-sensors) | Reads temperature, load, memory and disk from your PC (.NET) |
-| 📊 [haze-hardware-ui](https://github.com/yarimbyte/haze-hardware-ui) | Gauges and charts for those numbers (React) |
-| 🗣️ [haze-speech-tr](https://github.com/yarimbyte/haze-speech-tr) | Prepares Turkish text for a voice, so that English words and abbreviations are read properly |
-| 🚀 [haze-release](https://github.com/yarimbyte/haze-release) | Follows an update and tells you once how it ended: done, failed or rolled back |
-| 👁️ [haze-vision](https://github.com/yarimbyte/haze-vision) | Reads a camera you choose and matches faces, with everything staying on your device |
-| ✋ [haze-approval](https://github.com/yarimbyte/haze-approval) | Shows what an AI agent is about to do and runs it once, only if you approve |
+| 🙈 [haze-redact](https://github.com/yarimbyte/haze-redact) | Hides passwords, codes and card numbers in a text before you share it with an AI or anyone else |
+| 🎭 [haze-face](https://github.com/yarimbyte/haze-face) | Gives your AI assistant a face: plays your own clips on a small screen as it talks and works |
+| 🌡️ [haze-sensors](https://github.com/yarimbyte/haze-sensors) | Reads the temperature, load, memory and disk values of a Windows PC for your own app |
+| 📊 [haze-hardware-ui](https://github.com/yarimbyte/haze-hardware-ui) | Ready-made gauges and charts for temperature, load, fan and disk speed in React |
+| 🗣️ [haze-speech-tr](https://github.com/yarimbyte/haze-speech-tr) | Makes Turkish text-to-speech pronounce English words, abbreviations and numbers properly |
+| 🚀 [haze-release](https://github.com/yarimbyte/haze-release) | Watches a software update and tells you once how it really ended |
+| 👁️ [haze-vision](https://github.com/yarimbyte/haze-vision) | Lets your home project recognise the people you introduce to it, without sending images anywhere |
+| ✋ [haze-approval](https://github.com/yarimbyte/haze-approval) | Asks you before an AI agent does something: you see the exact action, then approve or reject it |
 
 ## 🗺️ Next on the map
 
 | Project | What it will do |
 |---|---|
-| 🌐 [haze-browser](https://github.com/yarimbyte/haze-browser) | Opens a web page in a clean session and gives your AI assistant its text and tables |
+| 🌐 [haze-browser](https://github.com/yarimbyte/haze-browser) | Lets your AI assistant read web pages in a clean browser that knows nothing about you |
 
-The repositories of these projects are open, but their code is not there yet, and there are no dates. Haze itself is not open source.
+The pages of these projects are open, their code is not there yet, and there are no dates.
 
 ## 💬 Taking part
 
