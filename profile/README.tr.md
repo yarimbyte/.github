@@ -2,8 +2,8 @@
 
 [🇬🇧 English](README.md)
 
-Basit işlere biraz fazla mühendislik katan bir bilgisayar mühendisiyim. Evde yaptıklarımı videoya çekiyorum, sonra işe
-yarayan parçaları herkesin kullanabileceği küçük araçlara dönüştürüyorum. Hepsi ücretsiz ve açık kaynak.
+Basit işlere biraz fazla mühendislik. yarimbyte teknoloji, yapay zekâ ve akıllı ev projeleri yapar, videoya çeker ve işe
+yarayan parçaları burada küçük araçlar olarak paylaşır. Hepsi ücretsiz ve açık kaynak.
 
 <a href="https://www.youtube.com/shorts/ld7s9lRbK1Y"><img src="https://i.ytimg.com/vi/ld7s9lRbK1Y/oardefault.jpg" width="200" alt="Uzaktaki kumanda belası"></a> <a href="https://www.youtube.com/shorts/aOjJ8Abkse0"><img src="https://i.ytimg.com/vi/aOjJ8Abkse0/oardefault.jpg" width="200" alt="Misafir Wi-Fi şifresini sorunca"></a>
 
@@ -17,7 +17,8 @@ yarayan parçaları herkesin kullanabileceği küçük araçlara dönüştürüy
 
 ## 🚧 Yapım aşamasında
 
-Her birinin ilk hâli kendi evimde çalışıyor. Sizin de kurabileceğiniz araçlara dönüştürüyorum, aşağı yukarı bu sırayla:
+Her birinin ilk hâli kendi sistemimizde çalışıyor. Sizin de kurabileceğiniz araçlara dönüştürüyoruz, aşağı yukarı bu
+sırayla:
 
 | Proje | Ne yapar |
 |---|---|

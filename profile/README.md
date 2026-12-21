@@ -2,8 +2,8 @@
 
 [🇹🇷 Türkçe](https://github.com/yarimbyte/.github/blob/main/profile/README.tr.md)
 
-I am a computer engineer who puts a little too much engineering into simple things. I film what I build at home, then
-turn the useful parts into small tools anyone can use, free and open source.
+A little too much engineering for simple things. yarimbyte builds technology, AI and smart home projects, films them, and
+shares the useful parts here as small tools, free and open source.
 
 <a href="https://www.youtube.com/shorts/ld7s9lRbK1Y"><img src="https://i.ytimg.com/vi/ld7s9lRbK1Y/oardefault.jpg" width="200" alt="The remote is too far away"></a> <a href="https://www.youtube.com/shorts/aOjJ8Abkse0"><img src="https://i.ytimg.com/vi/aOjJ8Abkse0/oardefault.jpg" width="200" alt="A guest asks for the Wi-Fi password"></a>
 
@@ -17,7 +17,8 @@ turn the useful parts into small tools anyone can use, free and open source.
 
 ## 🚧 In progress
 
-A first version of each runs in my own home. I am turning them into tools you can install, roughly in this order:
+A first version of each already runs in our own setup. We are turning them into tools you can install, roughly in this
+order:
 
 | Project | What it does |
 |---|---|
