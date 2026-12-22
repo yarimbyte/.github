@@ -16,7 +16,7 @@ yarayan parçaları burada küçük araçlar olarak paylaşır. Hepsi ücretsiz 
 <td width="50%" valign="top">
 
 **🌡️ [haze-sensors](https://github.com/yarimbyte/haze-sensors)**<br>
-Windows bilgisayarın ya da Mac'in sıcaklık, yük, bellek, fan ve disk değerlerini terminalde gösterir
+Windows bilgisayarın ya da Apple işlemcili Mac'in sıcaklık, yük, bellek, fan ve disk değerlerini terminalde gösterir
 
 <a href="https://github.com/yarimbyte/haze-sensors"><img src="https://raw.githubusercontent.com/yarimbyte/haze-sensors/develop/docs/images/dashboard.png" width="400" alt="İşlemci, ekran kartı ve bellek ölçümlerini gösteren terminal ekranı"></a>
 
