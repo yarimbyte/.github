@@ -39,6 +39,14 @@ Follows a software update and reports once how it ended
 <a href="https://github.com/yarimbyte/haze-release"><img src="https://raw.githubusercontent.com/yarimbyte/haze-release/develop/docs/images/terminal.png" width="400" alt="Terminal in which the end of an update is reported once"></a>
 
 </td>
+<td width="50%" valign="top">
+
+**📶 [haze-wifi](https://github.com/yarimbyte/haze-wifi)**<br>
+Shows a QR code that lets a guest join your Wi-Fi
+
+<a href="https://github.com/yarimbyte/haze-wifi"><img src="https://raw.githubusercontent.com/yarimbyte/haze-wifi/develop/docs/images/terminal.png" width="400" alt="Terminal with the QR code of a made-up network"></a>
+
+</td>
 </tr>
 </table>
 
