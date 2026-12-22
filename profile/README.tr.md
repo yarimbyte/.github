@@ -39,6 +39,14 @@ Yazılım güncellemesini izler, nasıl bittiğini bir kez bildirir
 <a href="https://github.com/yarimbyte/haze-release"><img src="https://raw.githubusercontent.com/yarimbyte/haze-release/develop/docs/images/terminal.png" width="400" alt="Güncellemenin bittiğini bir kez bildiren terminal"></a>
 
 </td>
+<td width="50%" valign="top">
+
+**📶 [haze-wifi](https://github.com/yarimbyte/haze-wifi)**<br>
+Misafirin Wi-Fi ağınıza bağlanması için QR kod gösterir
+
+<a href="https://github.com/yarimbyte/haze-wifi"><img src="https://raw.githubusercontent.com/yarimbyte/haze-wifi/develop/docs/images/terminal.png" width="400" alt="Uydurma bir ağın QR kodunu gösteren terminal"></a>
+
+</td>
 </tr>
 </table>
 
