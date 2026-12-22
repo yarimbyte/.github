@@ -48,6 +48,16 @@ Shows a QR code on your computer or TV that lets a guest join your Wi-Fi
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+**🔒 [haze-kiosk](https://github.com/yarimbyte/haze-kiosk)**<br>
+Locks an Android tablet or phone to your own home screen and the few apps you choose
+
+<a href="https://github.com/yarimbyte/haze-kiosk"><img src="https://raw.githubusercontent.com/yarimbyte/haze-kiosk/develop/docs/images/face.webp" width="400" alt="Tablet home screen with a face of light that thinks and then says the time"></a>
+
+</td>
+</tr>
 </table>
 
 ## 🚧 In progress
