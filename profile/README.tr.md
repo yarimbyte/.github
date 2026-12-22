@@ -42,7 +42,7 @@ Yazılım güncellemesini izler, nasıl bittiğini bir kez bildirir
 <td width="50%" valign="top">
 
 **📶 [haze-wifi](https://github.com/yarimbyte/haze-wifi)**<br>
-Misafirin Wi-Fi ağınıza bağlanması için QR kod gösterir
+Misafirin Wi-Fi ağınıza bağlanması için bilgisayarda ya da televizyonda QR kod gösterir
 
 <a href="https://github.com/yarimbyte/haze-wifi"><img src="https://raw.githubusercontent.com/yarimbyte/haze-wifi/develop/docs/images/terminal.png" width="400" alt="Uydurma bir ağın QR kodunu gösteren terminal"></a>
 
