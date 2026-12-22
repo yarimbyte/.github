@@ -42,7 +42,7 @@ Follows a software update and reports once how it ended
 <td width="50%" valign="top">
 
 **📶 [haze-wifi](https://github.com/yarimbyte/haze-wifi)**<br>
-Shows a QR code that lets a guest join your Wi-Fi
+Shows a QR code on your computer or TV that lets a guest join your Wi-Fi
 
 <a href="https://github.com/yarimbyte/haze-wifi"><img src="https://raw.githubusercontent.com/yarimbyte/haze-wifi/develop/docs/images/terminal.png" width="400" alt="Terminal with the QR code of a made-up network"></a>
 
