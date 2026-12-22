@@ -16,7 +16,7 @@ shares the useful parts here as small tools, free and open source.
 <td width="50%" valign="top">
 
 **🌡️ [haze-sensors](https://github.com/yarimbyte/haze-sensors)**<br>
-Shows the temperature, load, memory, fan and disk readings of a Windows PC or a Mac in the terminal
+Shows the temperature, load, memory, fan and disk readings of a Windows PC or a Mac with an Apple chip in the terminal
 
 <a href="https://github.com/yarimbyte/haze-sensors"><img src="https://raw.githubusercontent.com/yarimbyte/haze-sensors/develop/docs/images/dashboard.png" width="400" alt="Terminal dashboard with live processor, graphics card and memory readings"></a>
 
