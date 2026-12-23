@@ -59,7 +59,11 @@ Misafirin Wi-Fi ağınıza bağlanması için bilgisayarda ya da televizyonda QR
 **🔒 [haze-kiosk](https://github.com/yarimbyte/haze-kiosk)**<br>
 Android tableti ya da telefonu kendi ana ekranınıza ve seçtiğiniz birkaç uygulamaya kilitler
 
-<a href="https://github.com/yarimbyte/haze-kiosk"><img src="https://raw.githubusercontent.com/yarimbyte/haze-kiosk/develop/docs/images/face.webp" width="400" alt="Işıktan bir yüzün düşünüp saati söylediği tablet ana ekranı"></a>
+<a href="https://github.com/yarimbyte/haze-kiosk"><img src="https://raw.githubusercontent.com/yarimbyte/haze-kiosk/develop/docs/images/haze-speaking.webp" width="400" alt="haze-kiosk ile kilitlenmiş tablette konuşan kendi asistanımız Haze"></a>
+
+Üstteki bizim Haze. Alttaki, kütüphaneyle gelen hazır yüz:
+
+<a href="https://github.com/yarimbyte/haze-kiosk"><img src="https://raw.githubusercontent.com/yarimbyte/haze-kiosk/develop/docs/images/face.webp" width="400" alt="Hazır ana ekran: ışıktan bir yüz düşünüp saati söylüyor"></a>
 
 </td>
 </tr>
