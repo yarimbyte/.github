@@ -5,12 +5,12 @@
 Basit işlere biraz fazla mühendislik. yarimbyte teknoloji, yapay zekâ ve akıllı ev projeleri yapar, videoya çeker ve işe
 yarayan parçaları burada küçük araçlar olarak paylaşır. Hepsi ücretsiz ve açık kaynak.
 
-<a href="https://www.youtube.com/shorts/ld7s9lRbK1Y"><img src="https://i.ytimg.com/vi/ld7s9lRbK1Y/oardefault.jpg" width="200" alt="Uzaktaki kumanda belası"></a> <a href="https://www.youtube.com/shorts/aOjJ8Abkse0"><img src="https://i.ytimg.com/vi/aOjJ8Abkse0/oardefault.jpg" width="200" alt="Misafir Wi-Fi şifresini sorunca"></a>
-
 <a href="https://github.com/yarimbyte/haze-kiosk/blob/develop/docs/README.tr.md"><img src="https://raw.githubusercontent.com/yarimbyte/haze-kiosk/develop/docs/images/haze-speaking.webp" width="820" alt="Tablet ekranı: yanıp sönen orb açılır, konuşan hologram Haze'e dönüşür"></a>
 
 Bu, [haze-kiosk](https://github.com/yarimbyte/haze-kiosk) ile kilitlenmiş bir tablette kendi asistanımız Haze. Görüntü tabletin
 ekranından kaydedildi.
+
+<a href="https://www.youtube.com/shorts/ld7s9lRbK1Y"><img src="https://i.ytimg.com/vi/ld7s9lRbK1Y/oardefault.jpg" width="200" alt="Uzaktaki kumanda belası"></a> <a href="https://www.youtube.com/shorts/aOjJ8Abkse0"><img src="https://i.ytimg.com/vi/aOjJ8Abkse0/oardefault.jpg" width="200" alt="Misafir Wi-Fi şifresini sorunca"></a>
 
 🎬 [YouTube](https://www.youtube.com/@yarimbyte) · 📸 [Instagram](https://www.instagram.com/yarimbyte)
 
