@@ -7,6 +7,11 @@ shares the useful parts here as small tools, free and open source.
 
 <a href="https://www.youtube.com/shorts/ld7s9lRbK1Y"><img src="https://i.ytimg.com/vi/ld7s9lRbK1Y/oardefault.jpg" width="200" alt="The remote is too far away"></a> <a href="https://www.youtube.com/shorts/aOjJ8Abkse0"><img src="https://i.ytimg.com/vi/aOjJ8Abkse0/oardefault.jpg" width="200" alt="A guest asks for the Wi-Fi password"></a>
 
+<a href="https://github.com/yarimbyte/haze-kiosk"><img src="https://raw.githubusercontent.com/yarimbyte/haze-kiosk/develop/docs/images/haze-speaking.webp" width="820" alt="Tablet screen: a glowing orb opens into Haze, a hologram that speaks"></a>
+
+This is Haze, our own assistant, on a tablet locked with [haze-kiosk](https://github.com/yarimbyte/haze-kiosk), recorded from
+its screen.
+
 🎬 [YouTube](https://www.youtube.com/@yarimbyte) · 📸 [Instagram](https://www.instagram.com/yarimbyte) (in Turkish)
 
 ## ✅ Ready to use
@@ -127,6 +132,7 @@ Prepares Turkish text for speech, so that English words are pronounced correctly
 | Project | What it does |
 |---|---|
 | 🌐 [haze-browser](https://github.com/yarimbyte/haze-browser) | Lets an AI assistant read web pages in a separate, clean browser session |
+| 👄 Speaking hologram | Turns one video of a face into a hologram whose mouth follows the voice, as in the picture at the top |
 
 The pages of the projects in progress and on the map are open, their code is not there yet, and there are no dates.
 
