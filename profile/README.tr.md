@@ -7,6 +7,11 @@ yarayan parçaları burada küçük araçlar olarak paylaşır. Hepsi ücretsiz 
 
 <a href="https://www.youtube.com/shorts/ld7s9lRbK1Y"><img src="https://i.ytimg.com/vi/ld7s9lRbK1Y/oardefault.jpg" width="200" alt="Uzaktaki kumanda belası"></a> <a href="https://www.youtube.com/shorts/aOjJ8Abkse0"><img src="https://i.ytimg.com/vi/aOjJ8Abkse0/oardefault.jpg" width="200" alt="Misafir Wi-Fi şifresini sorunca"></a>
 
+<a href="https://github.com/yarimbyte/haze-kiosk/blob/develop/docs/README.tr.md"><img src="https://raw.githubusercontent.com/yarimbyte/haze-kiosk/develop/docs/images/haze-speaking.webp" width="820" alt="Tablet ekranı: yanıp sönen orb açılır, konuşan hologram Haze'e dönüşür"></a>
+
+Bu, [haze-kiosk](https://github.com/yarimbyte/haze-kiosk) ile kilitlenmiş bir tablette kendi asistanımız Haze. Görüntü tabletin
+ekranından kaydedildi.
+
 🎬 [YouTube](https://www.youtube.com/@yarimbyte) · 📸 [Instagram](https://www.instagram.com/yarimbyte)
 
 ## ✅ Kullanıma hazır
@@ -126,6 +131,7 @@ Türkçe metni seslendirmeye hazırlar, İngilizce kelimeler doğru okunur
 | Proje | Ne yapar |
 |---|---|
 | 🌐 [haze-browser](https://github.com/yarimbyte/haze-browser) | Yapay zekâ asistanı web sayfalarını ayrı, temiz bir tarayıcı oturumunda okur |
+| 👄 Konuşan hologram | Tek bir yüz videosunu, ağzı sesi izleyen bir holograma dönüştürür; en üstteki görüntüdeki gibi |
 
 Yapım aşamasında ve sırada olan projelerin sayfaları açık, kodları henüz orada değil, tarih de yok.
 
