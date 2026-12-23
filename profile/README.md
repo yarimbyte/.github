@@ -59,7 +59,11 @@ Shows a QR code on your computer or TV that lets a guest join your Wi-Fi
 **🔒 [haze-kiosk](https://github.com/yarimbyte/haze-kiosk)**<br>
 Locks an Android tablet or phone to your own home screen and the few apps you choose
 
-<a href="https://github.com/yarimbyte/haze-kiosk"><img src="https://raw.githubusercontent.com/yarimbyte/haze-kiosk/develop/docs/images/face.webp" width="400" alt="Tablet home screen with a face of light that thinks and then says the time"></a>
+<a href="https://github.com/yarimbyte/haze-kiosk"><img src="https://raw.githubusercontent.com/yarimbyte/haze-kiosk/develop/docs/images/haze-speaking.webp" width="400" alt="Haze, our own assistant, speaking on a tablet locked with haze-kiosk"></a>
+
+Above is Haze, our own. Below is the ready-made face you get with the library:
+
+<a href="https://github.com/yarimbyte/haze-kiosk"><img src="https://raw.githubusercontent.com/yarimbyte/haze-kiosk/develop/docs/images/face.webp" width="400" alt="The ready-made home screen: a face of light that thinks and then says the time"></a>
 
 </td>
 </tr>
