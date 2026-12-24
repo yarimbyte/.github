@@ -57,7 +57,7 @@ Shows a QR code on your computer or TV that lets a guest join your Wi-Fi
 <td width="50%" valign="top">
 
 **🔒 [haze-kiosk](https://github.com/yarimbyte/haze-kiosk)**<br>
-Locks an Android tablet or phone to your own home screen and the few apps you choose
+Locks an Android tablet or phone to your own home screen and the few apps you choose; its face can be a speaking hologram made from your own video
 
 <a href="https://github.com/yarimbyte/haze-kiosk"><img src="https://raw.githubusercontent.com/yarimbyte/haze-kiosk/develop/docs/images/haze-speaking.webp" width="400" alt="Haze, our own assistant, speaking on a tablet locked with haze-kiosk"></a>
 
@@ -136,7 +136,6 @@ Prepares Turkish text for speech, so that English words are pronounced correctly
 | Project | What it does |
 |---|---|
 | 🌐 [haze-browser](https://github.com/yarimbyte/haze-browser) | Lets an AI assistant read web pages in a separate, clean browser session |
-| 👄 Speaking hologram | Turns one video of a face into a hologram whose mouth follows the voice, as in the picture at the top |
 
 The pages of the projects in progress and on the map are open, their code is not there yet, and there are no dates.
 

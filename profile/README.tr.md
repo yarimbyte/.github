@@ -57,7 +57,7 @@ Misafirin Wi-Fi ağınıza bağlanması için bilgisayarda ya da televizyonda QR
 <td width="50%" valign="top">
 
 **🔒 [haze-kiosk](https://github.com/yarimbyte/haze-kiosk)**<br>
-Android tableti ya da telefonu kendi ana ekranınıza ve seçtiğiniz birkaç uygulamaya kilitler
+Android tableti ya da telefonu kendi ana ekranınıza ve seçtiğiniz birkaç uygulamaya kilitler; yüzü, kendi videonuzdan yapılan konuşan bir hologram olabilir
 
 <a href="https://github.com/yarimbyte/haze-kiosk"><img src="https://raw.githubusercontent.com/yarimbyte/haze-kiosk/develop/docs/images/haze-speaking.webp" width="400" alt="haze-kiosk ile kilitlenmiş tablette konuşan kendi asistanımız Haze"></a>
 
@@ -135,7 +135,6 @@ Türkçe metni seslendirmeye hazırlar, İngilizce kelimeler doğru okunur
 | Proje | Ne yapar |
 |---|---|
 | 🌐 [haze-browser](https://github.com/yarimbyte/haze-browser) | Yapay zekâ asistanı web sayfalarını ayrı, temiz bir tarayıcı oturumunda okur |
-| 👄 Konuşan hologram | Tek bir yüz videosunu, ağzı sesi izleyen bir holograma dönüştürür; en üstteki görüntüdeki gibi |
 
 Yapım aşamasında ve sırada olan projelerin sayfaları açık, kodları henüz orada değil, tarih de yok.
 
