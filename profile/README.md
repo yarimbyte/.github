@@ -66,6 +66,12 @@ Above is Haze, our own. Below is the ready-made face you get with the library:
 <a href="https://github.com/yarimbyte/haze-kiosk"><img src="https://raw.githubusercontent.com/yarimbyte/haze-kiosk/develop/docs/images/face.webp" width="400" alt="The ready-made home screen: a face of light that thinks and then says the time"></a>
 
 </td>
+<td width="50%" valign="top">
+
+**📜 [haze-prompter](https://github.com/yarimbyte/haze-prompter)**<br>
+A free teleprompter for Android: your text scrolls over the camera while you record, and is not in the video
+
+</td>
 </tr>
 </table>
 
