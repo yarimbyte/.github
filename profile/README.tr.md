@@ -66,6 +66,12 @@ Android tableti ya da telefonu kendi ana ekranınıza ve seçtiğiniz birkaç uy
 <a href="https://github.com/yarimbyte/haze-kiosk"><img src="https://raw.githubusercontent.com/yarimbyte/haze-kiosk/develop/docs/images/face.webp" width="400" alt="Hazır ana ekran: ışıktan bir yüz düşünüp saati söylüyor"></a>
 
 </td>
+<td width="50%" valign="top">
+
+**📜 [haze-prompter](https://github.com/yarimbyte/haze-prompter)**<br>
+Android için ücretsiz prompter: metniniz çekim yaparken kameranın üstünde kayar, videoya girmez
+
+</td>
 </tr>
 </table>
 
