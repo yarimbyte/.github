@@ -82,6 +82,14 @@ Kendi yapay zekânızın testini iki terminal penceresinde canlı izletir
 <a href="https://github.com/yarimbyte/evalwall"><img src="https://raw.githubusercontent.com/yarimbyte/evalwall/develop/docs/images/screen.tr.png" width="400" alt="Uydurma bir testi gösteren iki terminal penceresi"></a>
 
 </td>
+<td width="50%" valign="top">
+
+**🖥️ [haze-evalwall](https://github.com/yarimbyte/haze-evalwall)**<br>
+Kendi yapay zekânızın testini iki terminal penceresinde canlı izletir
+
+<a href="https://github.com/yarimbyte/haze-evalwall"><img src="https://raw.githubusercontent.com/yarimbyte/haze-evalwall/develop/docs/images/screen.tr.png" width="400" alt="Uydurma bir testi gösteren iki terminal penceresi"></a>
+
+</td>
 </tr>
 </table>
 
