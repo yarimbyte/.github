@@ -82,6 +82,14 @@ Watch the test of your own AI live on two terminal windows
 <a href="https://github.com/yarimbyte/evalwall"><img src="https://raw.githubusercontent.com/yarimbyte/evalwall/develop/docs/images/screen.png" width="400" alt="Two terminal windows that show a made-up test"></a>
 
 </td>
+<td width="50%" valign="top">
+
+**🖥️ [haze-evalwall](https://github.com/yarimbyte/haze-evalwall)**<br>
+Watch the test of your own AI live on two terminal windows
+
+<a href="https://github.com/yarimbyte/haze-evalwall"><img src="https://raw.githubusercontent.com/yarimbyte/haze-evalwall/develop/docs/images/screen.png" width="400" alt="Two terminal windows that show a made-up test"></a>
+
+</td>
 </tr>
 </table>
 
