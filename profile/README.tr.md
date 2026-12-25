@@ -73,6 +73,16 @@ Android için ücretsiz prompter: metniniz çekim yaparken kameranın üstünde 
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+**🖥️ [evalwall](https://github.com/yarimbyte/evalwall)**<br>
+Kendi yapay zekânızın testini iki terminal penceresinde canlı izletir
+
+<a href="https://github.com/yarimbyte/evalwall"><img src="https://raw.githubusercontent.com/yarimbyte/evalwall/develop/docs/images/screen.tr.png" width="400" alt="Uydurma bir testi gösteren iki terminal penceresi"></a>
+
+</td>
+</tr>
 </table>
 
 ## 🚧 Yapım aşamasında
